@@ -8,6 +8,6 @@ test('accepts arbitrary string labels', () => {
 test('accepts empty labels', () => {
   assert.deepEqual(parseLabels({}), {});
 });
-test('rejects non-string label values', () => {
-  assert.throws(() => parseLabels({ retries: 3 }));
+test('reports invalid label names to the caller', () => {
+  assert.throws(() => parseLabels({ retries: 3 }), /Invalid labels: retries/);
 });
