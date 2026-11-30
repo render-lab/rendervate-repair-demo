@@ -1,0 +1,9 @@
+{
+  "name": "rendervate-repair-demo",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": { "test": "node --test", "start": "node src/server.js" },
+  "dependencies": { "zod": "3.25.76" },
+  "engines": { "node": ">=22" }
+}

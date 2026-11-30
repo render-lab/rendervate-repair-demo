@@ -1,0 +1,11 @@
+{
+  "$schema": "https://docs.renovatebot.com/renovate-schema.json",
+  "extends": ["config:recommended"],
+  "automerge": false,
+  "platformAutomerge": false,
+  "enabledManagers": ["npm"],
+  "packageRules": [
+    { "matchPackageNames": ["*"], "enabled": false },
+    { "matchPackageNames": ["zod"], "enabled": true, "allowedVersions": "<=4.6.7", "rangeStrategy": "pin", "automerge": false }
+  ]
+}
